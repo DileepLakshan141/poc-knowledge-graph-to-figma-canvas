@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "TalkToFigma": {
+      "type": "stdio",
+      "command": "bun",
+      "args": [
+        "E:/projects/figma/cursor-talk-to-figma-mcp/src/talk_to_figma_mcp/server.ts"
+      ]
+    },
+    "DesignGraph": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["tsx", "E:/projects/figma-connect-v1/src/mcp/server.ts"]
+    }
+  }
+}

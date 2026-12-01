@@ -1,0 +1,47 @@
+{
+  "screens": [
+    {
+      "id": "SavedAddresses",
+      "elements": [
+        { "component": "ScreenTitle", "label": "Saved Addresses" },
+        { "component": "ListItem", "label": "Saved address" },
+        {
+          "component": "Button",
+          "label": "Delete",
+          "variant": "destructive",
+          "intent": "delete",
+          "goesTo": "ConfirmDelete",
+          "background": "color.action-destructive",
+          "textColor": "color.on-action",
+          "height": "48"
+        }
+      ]
+    },
+    {
+      "id": "ConfirmDelete",
+      "elements": [
+        { "component": "ScreenTitle", "label": "Confirm Delete" },
+        {
+          "component": "Button",
+          "label": "Delete",
+          "variant": "destructive",
+          "intent": "delete",
+          "goesTo": "SavedAddresses",
+          "background": "color.action-destructive",
+          "textColor": "color.on-action",
+          "height": "48"
+        },
+        {
+          "component": "Button",
+          "label": "Cancel",
+          "variant": "secondary",
+          "intent": "cancel",
+          "goesTo": "SavedAddresses",
+          "background": "color.surface",
+          "textColor": "color.text",
+          "height": "48"
+        }
+      ]
+    }
+  ]
+}

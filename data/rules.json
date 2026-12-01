@@ -1,0 +1,32 @@
+[
+  {
+    "id": "R1",
+    "text": "A delete action must use the destructive button.",
+    "appliesTo": ["Button", "SavedAddresses", "ConfirmDelete"]
+  },
+  {
+    "id": "R2",
+    "text": "A destructive action must be confirmed on a separate screen before it happens.",
+    "appliesTo": ["SavedAddresses", "ConfirmDelete"]
+  },
+  {
+    "id": "R3",
+    "text": "A confirmation screen must offer a secondary Cancel button that returns to the previous screen.",
+    "appliesTo": ["Button", "ConfirmDelete"]
+  },
+  {
+    "id": "R4",
+    "text": "A screen may have at most one primary or destructive button.",
+    "appliesTo": ["Button", "SavedAddresses", "ConfirmDelete"]
+  },
+  {
+    "id": "R5",
+    "text": "Every button must be at least 48 px high.",
+    "appliesTo": ["Button"]
+  },
+  {
+    "id": "R6",
+    "text": "Use only design tokens. Raw colour values are forbidden.",
+    "appliesTo": ["Button", "SavedAddresses", "ConfirmDelete"]
+  }
+]
