@@ -1,0 +1,41 @@
+{
+  "components": [
+    {
+      "name": "Button",
+      "heightToken": "size.touch-target",
+      "variants": [
+        {
+          "name": "primary",
+          "background": "color.button-primary",
+          "text": "color.text-on-color"
+        },
+        {
+          "name": "secondary",
+          "background": "color.button-secondary",
+          "text": "color.text-on-color"
+        },
+        {
+          "name": "destructive",
+          "background": "color.button-danger-primary",
+          "text": "color.text-on-color"
+        }
+      ]
+    },
+    { "name": "ListItem", "variants": [] },
+    { "name": "ScreenTitle", "variants": [] }
+  ],
+  "screens": [
+    {
+      "id": "SavedAddresses",
+      "title": "Saved Addresses",
+      "components": ["ScreenTitle", "ListItem", "Button"],
+      "next": ["ConfirmDelete"]
+    },
+    {
+      "id": "ConfirmDelete",
+      "title": "Confirm Delete",
+      "components": ["ScreenTitle", "Button"],
+      "next": ["SavedAddresses"]
+    }
+  ]
+}

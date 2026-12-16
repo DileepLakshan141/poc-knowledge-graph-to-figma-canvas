@@ -1,5 +1,8 @@
 import { readFileSync } from "node:fs";
 import { TokenLoader } from "./tokens/token-loader";
+import dotenv from "dotenv";
+
+dotenv.config();
 
 const loader = new TokenLoader((path) => readFileSync(path, "utf8"));
 

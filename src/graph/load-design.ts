@@ -15,25 +15,21 @@ export async function loadDesign(
   if (unknown.length > 0)
     throw new Error(`Unknown tokens: ${unknown.join(", ")}`);
 
-  await store.query(
-    "CREATE NODE TABLE Token(name STRING, value STRING, PRIMARY KEY(name))",
-  );
-  await store.query(
-    "CREATE NODE TABLE Component(name STRING, PRIMARY KEY(name))",
-  );
-  await store.query(
-    "CREATE NODE TABLE Variant(id STRING, name STRING, PRIMARY KEY(id))",
-  );
-  await store.query("CREATE REL TABLE HAS_VARIANT(FROM Component TO Variant)");
-  await store.query(
-    "CREATE REL TABLE USES_TOKEN(FROM Variant TO Token, role STRING)",
-  );
 
-  for (const { name, value } of tokens) {
-    await store.query("CREATE (:Token {name: $name, value: $value})", {
-      name,
-      value: String(value),
-    });
+  for (const { name, value, role = "", themes = {} } of tokens) {
+    await store.query(
+      "CREATE (:Token {name: $name, value: $value, role: $role})",
+      { name, value: String(value), role },
+    );
+
+    for (const [theme, hex] of Object.entries(themes)) {
+      // MERGE creates the theme only the first time it is seen.
+      await store.query("MERGE (:Theme {name: $theme})", { theme });
+      await store.query(
+        "MATCH (t:Token {name: $name}), (m:Theme {name: $theme}) CREATE (t)-[:HAS_VALUE {value: $hex}]->(m)",
+        { name, theme, hex },
+      );
+    }
   }
 
   for (const component of design.components) {

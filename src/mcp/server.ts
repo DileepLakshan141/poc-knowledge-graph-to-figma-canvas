@@ -5,7 +5,7 @@ import { ScreenSpecRepository } from "../graph/screen-spec-repository";
 import { createServer } from "./create-server";
 import { GraphPlanChecker } from "../validation/graph-plan-checker";
 
-const dataDir = fileURLToPath(new URL("../../data", import.meta.url));
+const dataDir = fileURLToPath(new URL("../../data/carbon", import.meta.url));
 const store = await buildGraph(dataDir);
 const checker = new GraphPlanChecker(store);
 const server = createServer(new ScreenSpecRepository(store), checker);

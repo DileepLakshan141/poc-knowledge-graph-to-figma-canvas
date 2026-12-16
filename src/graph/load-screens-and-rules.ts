@@ -8,18 +8,6 @@ export async function loadScreensAndRules(
   design: Design,
   rules: Rule[],
 ) {
-  await store.query(
-    "CREATE NODE TABLE Screen(id STRING, title STRING, PRIMARY KEY(id))",
-  );
-  await store.query(
-    "CREATE NODE TABLE Rule(id STRING, text STRING, PRIMARY KEY(id))",
-  );
-  await store.query("CREATE REL TABLE HAS_HEIGHT(FROM Component TO Token)");
-  await store.query("CREATE REL TABLE CONTAINS(FROM Screen TO Component)");
-  await store.query("CREATE REL TABLE FOLLOWED_BY(FROM Screen TO Screen)");
-  await store.query(
-    "CREATE REL TABLE CONSTRAINED_BY(FROM Component TO Rule, FROM Screen TO Rule)",
-  );
 
   for (const { name, heightToken } of design.components) {
     if (!heightToken) continue;

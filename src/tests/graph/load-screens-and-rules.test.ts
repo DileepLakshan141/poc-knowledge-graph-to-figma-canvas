@@ -4,6 +4,7 @@ import { DesignSchema } from "../../design/design-schema";
 import { GraphStore } from "../../graph/graph-store";
 import { loadDesign } from "../../graph/load-design";
 import { loadScreensAndRules } from "../../graph/load-screens-and-rules";
+import { createSchema } from "../../graph/ontology";
 import { RuleFileSchema } from "../../rules/rules-schema";
 import { TokenLoader } from "../../tokens/token-loader";
 
@@ -17,6 +18,7 @@ describe("the full graph", () => {
     const design = DesignSchema.parse(JSON.parse(read("data/design.json")));
     const rules = RuleFileSchema.parse(JSON.parse(read("data/rules.json")));
 
+    await createSchema(store);
     await loadDesign(store, tokens, design);
     await loadScreensAndRules(store, design, rules);
   });

@@ -20,6 +20,7 @@
   "dependencies": {
     "@ladybugdb/core": "^0.23.1",
     "@modelcontextprotocol/sdk": "^1.32.2",
+    "dotenv": "^18.0.10",
     "zod": "^4.6.7"
   }
 }
