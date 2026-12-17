@@ -4,943 +4,1930 @@
       "$value": {
         "hex": "#ffffff"
       },
-      "$description": "Default page background;\nUI Shell base color"
+      "$description": "Default page background;\nUI Shell base color",
+      "$themes": {
+        "White": "#ffffff",
+        "Gray 10": "#f4f4f4",
+        "Gray 90": "#262626",
+        "Gray 100": "#161616"
+      }
     },
     "background-hover": {
       "$value": {
         "hex": "#8d8d8d"
       },
-      "$description": "Hover color for $background;\nHover color for transparent backgrounds"
+      "$description": "Hover color for $background;\nHover color for transparent backgrounds",
+      "$themes": {
+        "White": "#8d8d8d",
+        "Gray 10": "#8d8d8d",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "background-active": {
       "$value": {
         "hex": "#8d8d8d"
       },
-      "$description": "Active color for $background"
+      "$description": "Active color for $background",
+      "$themes": {
+        "White": "#8d8d8d",
+        "Gray 10": "#8d8d8d",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "background-selected": {
       "$value": {
         "hex": "#8d8d8d"
       },
-      "$description": "Selected color for $background"
+      "$description": "Selected color for $background",
+      "$themes": {
+        "White": "#8d8d8d",
+        "Gray 10": "#8d8d8d",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "background-selected-hover": {
       "$value": {
         "hex": "#8d8d8d"
       },
-      "$description": "Hover color for $background-selected"
+      "$description": "Hover color for $background-selected",
+      "$themes": {
+        "White": "#8d8d8d",
+        "Gray 10": "#8d8d8d",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "background-inverse": {
       "$value": {
         "hex": "#393939"
       },
-      "$description": "High contrast backgrounds;\nHigh contrast elements"
+      "$description": "High contrast backgrounds;\nHigh contrast elements",
+      "$themes": {
+        "White": "#393939",
+        "Gray 10": "#393939",
+        "Gray 90": "#f4f4f4",
+        "Gray 100": "#f4f4f4"
+      }
     },
     "background-inverse-hover": {
       "$value": {
         "hex": "#4c4c4c"
       },
-      "$description": "Hover color for $background-inverse"
+      "$description": "Hover color for $background-inverse",
+      "$themes": {
+        "White": "#4c4c4c",
+        "Gray 10": "#4c4c4c",
+        "Gray 90": "#e5e5e5",
+        "Gray 100": "#e5e5e5"
+      }
     },
     "background-brand": {
       "$value": {
         "hex": "#0F62FE"
       },
-      "$description": "Feature background color"
+      "$description": "Feature background color",
+      "$themes": {
+        "White": "#0F62FE",
+        "Gray 10": "#0F62FE",
+        "Gray 90": "#0f62fe",
+        "Gray 100": "#0f62fe"
+      }
     },
     "layer-01": {
       "$value": {
         "hex": "#f4f4f4"
       },
-      "$description": "Background color for layers on top of $background"
+      "$description": "Background color for layers on top of $background",
+      "$themes": {
+        "White": "#f4f4f4",
+        "Gray 10": "#ffffff",
+        "Gray 90": "#393939",
+        "Gray 100": "#262626"
+      }
     },
     "layer-02": {
       "$value": {
         "hex": "#ffffff"
       },
-      "$description": "Background color for layers on top of $layer-01"
+      "$description": "Background color for layers on top of $layer-01",
+      "$themes": {
+        "White": "#ffffff",
+        "Gray 10": "#f4f4f4",
+        "Gray 90": "#525252",
+        "Gray 100": "#393939"
+      }
     },
     "layer-03": {
       "$value": {
         "hex": "#f4f4f4"
       },
-      "$description": "Background color for layers on top of $layer-02"
+      "$description": "Background color for layers on top of $layer-02",
+      "$themes": {
+        "White": "#f4f4f4",
+        "Gray 10": "#ffffff",
+        "Gray 90": "#6f6f6f",
+        "Gray 100": "#525252"
+      }
     },
     "layer-hover-01": {
       "$value": {
         "hex": "#e8e8e8"
       },
-      "$description": "Hover state color for $layer-01"
+      "$description": "Hover state color for $layer-01",
+      "$themes": {
+        "White": "#e8e8e8",
+        "Gray 10": "#e8e8e8",
+        "Gray 90": "#474747",
+        "Gray 100": "#333333"
+      }
     },
     "layer-hover-02": {
       "$value": {
         "hex": "#e8e8e8"
       },
-      "$description": "Hover state color for $layer-02"
+      "$description": "Hover state color for $layer-02",
+      "$themes": {
+        "White": "#e8e8e8",
+        "Gray 10": "#e8e8e8",
+        "Gray 90": "#636363",
+        "Gray 100": "#474747"
+      }
     },
     "layer-hover-03": {
       "$value": {
         "hex": "#e8e8e8"
       },
-      "$description": "Hover state color for $layer-03"
+      "$description": "Hover state color for $layer-03",
+      "$themes": {
+        "White": "#e8e8e8",
+        "Gray 10": "#e8e8e8",
+        "Gray 90": "#5e5e5e",
+        "Gray 100": "#636363"
+      }
     },
     "layer-active-01": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Active state color for $layer-01"
+      "$description": "Active state color for $layer-01",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#c6c6c6",
+        "Gray 90": "#6f6f6f",
+        "Gray 100": "#525252"
+      }
     },
     "layer-active-02": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Active state color for $layer-02"
+      "$description": "Active state color for $layer-02",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#c6c6c6",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#6f6f6f"
+      }
     },
     "layer-active-03": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Active state color for $layer-03"
+      "$description": "Active state color for $layer-03",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#c6c6c6",
+        "Gray 90": "#393939",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "layer-selected-01": {
       "$value": {
         "hex": "#e0e0e0"
       },
-      "$description": "Selected state color for $layer-01"
+      "$description": "Selected state color for $layer-01",
+      "$themes": {
+        "White": "#e0e0e0",
+        "Gray 10": "#e0e0e0",
+        "Gray 90": "#525252",
+        "Gray 100": "#393939"
+      }
     },
     "layer-selected-02": {
       "$value": {
         "hex": "#e0e0e0"
       },
-      "$description": "Selected state color for $layer-02"
+      "$description": "Selected state color for $layer-02",
+      "$themes": {
+        "White": "#e0e0e0",
+        "Gray 10": "#e0e0e0",
+        "Gray 90": "#6f6f6f",
+        "Gray 100": "#525252"
+      }
     },
     "layer-selected-03": {
       "$value": {
         "hex": "#e0e0e0"
       },
-      "$description": "Selected state color for $layer-03"
+      "$description": "Selected state color for $layer-03",
+      "$themes": {
+        "White": "#e0e0e0",
+        "Gray 10": "#e0e0e0",
+        "Gray 90": "#525252",
+        "Gray 100": "#6f6f6f"
+      }
     },
     "layer-selected-hover-01": {
       "$value": {
         "hex": "#cacaca"
       },
-      "$description": "Hover stated color for $layer-selected-01"
+      "$description": "Hover stated color for $layer-selected-01",
+      "$themes": {
+        "White": "#cacaca",
+        "Gray 10": "#cacaca",
+        "Gray 90": "#656565",
+        "Gray 100": "#4c4c4c"
+      }
     },
     "layer-selected-hover-02": {
       "$value": {
         "hex": "#cacaca"
       },
-      "$description": "Hover stated color for $layer-selected-02"
+      "$description": "Hover stated color for $layer-selected-02",
+      "$themes": {
+        "White": "#cacaca",
+        "Gray 10": "#cacaca",
+        "Gray 90": "#5e5e5e",
+        "Gray 100": "#656565"
+      }
     },
     "layer-selected-hover-03": {
       "$value": {
         "hex": "#cacaca"
       },
-      "$description": "Hover stated color for $layer-selected-03"
+      "$description": "Hover stated color for $layer-selected-03",
+      "$themes": {
+        "White": "#cacaca",
+        "Gray 10": "#cacaca",
+        "Gray 90": "#656565",
+        "Gray 100": "#5e5e5e"
+      }
     },
     "layer-selected-inverse": {
       "$value": {
         "hex": "#161616"
       },
-      "$description": "High contrast elements;\n4.5:1 AA element contrast"
+      "$description": "High contrast elements;\n4.5:1 AA element contrast",
+      "$themes": {
+        "White": "#161616",
+        "Gray 10": "#161616",
+        "Gray 90": "#f4f4f4",
+        "Gray 100": "#f4f4f4"
+      }
     },
     "layer-selected-disabled": {
       "$value": {
         "hex": "#8d8d8d"
       },
-      "$description": "Disabled state color for selected layers"
+      "$description": "Disabled state color for selected layers",
+      "$themes": {
+        "White": "#8d8d8d",
+        "Gray 10": "#8d8d8d",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#6f6f6f"
+      }
     },
     "layer-accent-01": {
       "$value": {
         "hex": "#e0e0e0"
       },
-      "$description": "Accent background color used along side $layer-01"
+      "$description": "Accent background color used along side $layer-01",
+      "$themes": {
+        "White": "#e0e0e0",
+        "Gray 10": "#e0e0e0",
+        "Gray 90": "#525252",
+        "Gray 100": "#393939"
+      }
     },
     "layer-accent-02": {
       "$value": {
         "hex": "#e0e0e0"
       },
-      "$description": "Accent background color used along side $layer-02"
+      "$description": "Accent background color used along side $layer-02",
+      "$themes": {
+        "White": "#e0e0e0",
+        "Gray 10": "#e0e0e0",
+        "Gray 90": "#6f6f6f",
+        "Gray 100": "#525252"
+      }
     },
     "layer-accent-03": {
       "$value": {
         "hex": "#e0e0e0"
       },
-      "$description": "Accent background color used along side $layer-03"
+      "$description": "Accent background color used along side $layer-03",
+      "$themes": {
+        "White": "#e0e0e0",
+        "Gray 10": "#e0e0e0",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#6f6f6f"
+      }
     },
     "layer-accent-hover-01": {
       "$value": {
         "hex": "#cacaca"
       },
-      "$description": "Hover background color for $layer-accent-01"
+      "$description": "Hover background color for $layer-accent-01",
+      "$themes": {
+        "White": "#cacaca",
+        "Gray 10": "#cacaca",
+        "Gray 90": "#656565",
+        "Gray 100": "#4c4c4c"
+      }
     },
     "layer-accent-hover-02": {
       "$value": {
         "hex": "#cacaca"
       },
-      "$description": "Hover background color for $layer-accent-02"
+      "$description": "Hover background color for $layer-accent-02",
+      "$themes": {
+        "White": "#cacaca",
+        "Gray 10": "#cacaca",
+        "Gray 90": "#5e5e5e",
+        "Gray 100": "#656565"
+      }
     },
     "layer-accent-hover-03": {
       "$value": {
         "hex": "#cacaca"
       },
-      "$description": "Hover background color for $layer-accent-03"
+      "$description": "Hover background color for $layer-accent-03",
+      "$themes": {
+        "White": "#cacaca",
+        "Gray 10": "#cacaca",
+        "Gray 90": "#7a7a7a",
+        "Gray 100": "#5e5e5e"
+      }
     },
     "layer-accent-active-01": {
       "$value": {
         "hex": "#a8a8a8"
       },
-      "$description": "Active background color for $layer-accent-01"
+      "$description": "Active background color for $layer-accent-01",
+      "$themes": {
+        "White": "#a8a8a8",
+        "Gray 10": "#a8a8a8",
+        "Gray 90": "#6f6f6f",
+        "Gray 100": "#525252"
+      }
     },
     "layer-accent-active-02": {
       "$value": {
         "hex": "#a8a8a8"
       },
-      "$description": "Active background color for $layer-accent-02"
+      "$description": "Active background color for $layer-accent-02",
+      "$themes": {
+        "White": "#a8a8a8",
+        "Gray 10": "#a8a8a8",
+        "Gray 90": "#393939",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "layer-accent-active-03": {
       "$value": {
         "hex": "#a8a8a8"
       },
-      "$description": "Active background color for $layer-accent-03"
+      "$description": "Active background color for $layer-accent-03",
+      "$themes": {
+        "White": "#a8a8a8",
+        "Gray 10": "#a8a8a8",
+        "Gray 90": "#525252",
+        "Gray 100": "#393939"
+      }
     },
     "field-01": {
       "$value": {
         "hex": "#f4f4f4"
       },
-      "$description": "Input field color on top of $background"
+      "$description": "Input field color on top of $background",
+      "$themes": {
+        "White": "#f4f4f4",
+        "Gray 10": "#ffffff",
+        "Gray 90": "#393939",
+        "Gray 100": "#262626"
+      }
     },
     "field-02": {
       "$value": {
         "hex": "#ffffff"
       },
-      "$description": "Input field color on top of $layer-01"
+      "$description": "Input field color on top of $layer-01",
+      "$themes": {
+        "White": "#ffffff",
+        "Gray 90": "#525252",
+        "Gray 100": "#393939"
+      }
     },
     "field-03": {
       "$value": {
         "hex": "#f4f4f4"
       },
-      "$description": "Input field color on top of $layer-02"
+      "$description": "Input field color on top of $layer-02",
+      "$themes": {
+        "White": "#f4f4f4",
+        "Gray 10": "#ffffff",
+        "Gray 90": "#6f6f6f",
+        "Gray 100": "#525252"
+      }
     },
     "field-hover-01": {
       "$value": {
         "hex": "#e8e8e8"
       },
-      "$description": "Hover background color for $field-01"
+      "$description": "Hover background color for $field-01",
+      "$themes": {
+        "White": "#e8e8e8",
+        "Gray 10": "#e8e8e8",
+        "Gray 90": "#474747",
+        "Gray 100": "#333333"
+      }
     },
     "field-hover-02": {
       "$value": {
         "hex": "#e8e8e8"
       },
-      "$description": "Hover background color for $field-02"
+      "$description": "Hover background color for $field-02",
+      "$themes": {
+        "White": "#e8e8e8",
+        "Gray 10": "#e8e8e8",
+        "Gray 90": "#636363",
+        "Gray 100": "#474747"
+      }
     },
     "field-hover-03": {
       "$value": {
         "hex": "#e8e8e8"
       },
-      "$description": "Hover background color for $field-03"
+      "$description": "Hover background color for $field-03",
+      "$themes": {
+        "White": "#e8e8e8",
+        "Gray 10": "#e8e8e8",
+        "Gray 90": "#5e5e5e",
+        "Gray 100": "#636363"
+      }
     },
     "border-interactive": {
       "$value": {
         "hex": "#0f62fe"
       },
-      "$description": "Interactive or selected border color"
+      "$description": "Interactive or selected border color",
+      "$themes": {
+        "White": "#0f62fe",
+        "Gray 10": "#0f62fe",
+        "Gray 90": "#4589ff",
+        "Gray 100": "#4589ff"
+      }
     },
     "border-subtle-00": {
       "$value": {
         "hex": "#e0e0e0"
       },
-      "$description": "Subtle border color on $background"
+      "$description": "Subtle border color on $background",
+      "$themes": {
+        "White": "#e0e0e0",
+        "Gray 10": "#c6c6c6",
+        "Gray 90": "#525252",
+        "Gray 100": "#525252"
+      }
     },
     "border-subtle-01": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Subtle border color on $layer-01"
+      "$description": "Subtle border color on $layer-01",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#e0e0e0",
+        "Gray 90": "#525252",
+        "Gray 100": "#525252"
+      }
     },
     "border-subtle-02": {
       "$value": {
         "hex": "#e0e0e0"
       },
-      "$description": "Subtle border color on $layer-02"
+      "$description": "Subtle border color on $layer-02",
+      "$themes": {
+        "White": "#e0e0e0",
+        "Gray 10": "#c6c6c6",
+        "Gray 90": "#6f6f6f",
+        "Gray 100": "#6f6f6f"
+      }
     },
     "border-subtle-03": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Subtle border color on $layer-03"
+      "$description": "Subtle border color on $layer-03",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#e0e0e0",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "border-subtle-selected-01": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Selected state color for $border-subtle-01"
+      "$description": "Selected state color for $border-subtle-01",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#c6c6c6",
+        "Gray 90": "#6f6f6f",
+        "Gray 100": "#6f6f6f"
+      }
     },
     "border-subtle-selected-02": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Selected state color for $border-subtle-02"
+      "$description": "Selected state color for $border-subtle-02",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#c6c6c6",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "border-subtle-selected-03": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Selected state color for $border-subtle-03"
+      "$description": "Selected state color for $border-subtle-03",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#c6c6c6",
+        "Gray 90": "#a8a8a8",
+        "Gray 100": "#a8a8a8"
+      }
     },
     "border-strong-01": {
       "$value": {
         "hex": "#8d8d8d"
       },
-      "$description": "3:1 AA color contrast border on $layer-01;\nBorder paired with $field-01"
+      "$description": "3:1 AA color contrast border on $layer-01;\nBorder paired with $field-01",
+      "$themes": {
+        "White": "#8d8d8d",
+        "Gray 10": "#8d8d8d",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#6f6f6f"
+      }
     },
     "border-strong-02": {
       "$value": {
         "hex": "#8d8d8d"
       },
-      "$description": "3:1 AA color contrast border on $layer-02;\nBorder paired with $field-02"
+      "$description": "3:1 AA color contrast border on $layer-02;\nBorder paired with $field-02",
+      "$themes": {
+        "White": "#8d8d8d",
+        "Gray 10": "#8d8d8d",
+        "Gray 90": "#a8a8a8",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "border-strong-03": {
       "$value": {
         "hex": "#8d8d8d"
       },
-      "$description": "3:1 AA color contrast border on $layer-03;\nBorder paired with $field-03"
+      "$description": "3:1 AA color contrast border on $layer-03;\nBorder paired with $field-03",
+      "$themes": {
+        "White": "#8d8d8d",
+        "Gray 10": "#8d8d8d",
+        "Gray 90": "#c6c6c6",
+        "Gray 100": "#a8a8a8"
+      }
     },
     "border-tile-01": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Border color on $layer-01 tile ($background background)"
+      "$description": "Border color on $layer-01 tile ($background background)",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#a8a8a8",
+        "Gray 90": "#6f6f6f",
+        "Gray 100": "#525252"
+      }
     },
     "border-tile-02": {
       "$value": {
         "hex": "#a8a8a8"
       },
-      "$description": "Border color on $field-02 tile ($layer-01 background)"
+      "$description": "Border color on $field-02 tile ($layer-01 background)",
+      "$themes": {
+        "White": "#a8a8a8",
+        "Gray 10": "#c6c6c6",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#6f6f6f"
+      }
     },
     "border-tile-03": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Border color on $field-03 tile ($layer-02 background)"
+      "$description": "Border color on $field-03 tile ($layer-02 background)",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#a8a8a8",
+        "Gray 90": "#a8a8a8",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "border-inverse": {
       "$value": {
         "hex": "#161616"
       },
-      "$description": "4.5:1 AA color contrast border on all layers\nHighest contrast border."
+      "$description": "4.5:1 AA color contrast border on all layers\nHighest contrast border.",
+      "$themes": {
+        "White": "#161616",
+        "Gray 10": "#161616",
+        "Gray 90": "#f4f4f4",
+        "Gray 100": "#f4f4f4"
+      }
     },
     "border-disabled": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Disabled state color for borders (excluding border-subtles)"
+      "$description": "Disabled state color for borders (excluding border-subtles)",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#c6c6c6",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "text-primary": {
       "$value": {
         "hex": "#161616"
       },
-      "$description": "Primary body copy;\nHeaders;\nHover text color for $text-secondary;\nSelected text color"
+      "$description": "Primary body copy;\nHeaders;\nHover text color for $text-secondary;\nSelected text color",
+      "$themes": {
+        "White": "#161616",
+        "Gray 10": "#161616",
+        "Gray 90": "#f4f4f4",
+        "Gray 100": "#f4f4f4"
+      }
     },
     "text-secondary": {
       "$value": {
         "hex": "#525252"
       },
-      "$description": "Secondary text color;\nInput labels color;\nUnselected text color"
+      "$description": "Secondary text color;\nInput labels color;\nUnselected text color",
+      "$themes": {
+        "White": "#525252",
+        "Gray 10": "#525252",
+        "Gray 90": "#c6c6c6",
+        "Gray 100": "#c6c6c6"
+      }
     },
     "text-placeholder": {
       "$value": {
         "hex": "#a8a8a8"
       },
-      "$description": "Placeholder text"
+      "$description": "Placeholder text",
+      "$themes": {
+        "White": "#a8a8a8",
+        "Gray 10": "#a8a8a8",
+        "Gray 90": "#6f6f6f",
+        "Gray 100": "#6f6f6f"
+      }
     },
     "text-on-color": {
       "$value": {
         "hex": "#ffffff"
       },
-      "$description": "Text on interactive colors"
+      "$description": "Text on interactive colors",
+      "$themes": {
+        "White": "#ffffff",
+        "Gray 10": "#ffffff",
+        "Gray 90": "#ffffff",
+        "Gray 100": "#ffffff"
+      }
     },
     "text-on-color-disabled": {
       "$value": {
         "hex": "#8d8d8d"
       },
-      "$description": "Disabled text color for $text-on-color"
+      "$description": "Disabled text color for $text-on-color",
+      "$themes": {
+        "White": "#8d8d8d",
+        "Gray 10": "#8d8d8d",
+        "Gray 90": "#ffffff",
+        "Gray 100": "#ffffff"
+      }
     },
     "text-helper": {
       "$value": {
         "hex": "#6f6f6f"
       },
-      "$description": "Tertiary text;\nHelp text"
+      "$description": "Tertiary text;\nHelp text",
+      "$themes": {
+        "White": "#6f6f6f",
+        "Gray 10": "#6f6f6f",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "text-error": {
       "$value": {
         "hex": "#da1e28"
       },
-      "$description": "Error message text"
+      "$description": "Error message text",
+      "$themes": {
+        "White": "#da1e28",
+        "Gray 10": "#da1e28",
+        "Gray 90": "#ffb3b8",
+        "Gray 100": "#ff8389"
+      }
     },
     "text-inverse": {
       "$value": {
         "hex": "#ffffff"
       },
-      "$description": "Text color on $background-inverse"
+      "$description": "Text color on $background-inverse",
+      "$themes": {
+        "White": "#ffffff",
+        "Gray 10": "#ffffff",
+        "Gray 90": "#161616",
+        "Gray 100": "#161616"
+      }
     },
     "text-disabled": {
       "$value": {
         "hex": "#161616"
       },
-      "$description": "Disabled text color;\nDisabled label"
+      "$description": "Disabled text color;\nDisabled label",
+      "$themes": {
+        "White": "#161616",
+        "Gray 10": "#161616",
+        "Gray 90": "#f4f4f4",
+        "Gray 100": "#f4f4f4"
+      }
     },
     "link-primary": {
       "$value": {
         "hex": "#0f62fe"
       },
-      "$description": "Primary links;\nGhost button"
+      "$description": "Primary links;\nGhost button",
+      "$themes": {
+        "White": "#0f62fe",
+        "Gray 10": "#0f62fe",
+        "Gray 90": "#78a9ff",
+        "Gray 100": "#78a9ff"
+      }
     },
     "link-primary-hover": {
       "$value": {
         "hex": "#054ada"
       },
-      "$description": "Hover state color for $link-primary"
+      "$description": "Hover state color for $link-primary",
+      "$themes": {
+        "White": "#054ada",
+        "Gray 10": "#054ada",
+        "Gray 90": "#a6c8ff",
+        "Gray 100": "#a6c8ff"
+      }
     },
     "link-secondary": {
       "$value": {
         "hex": "#0043ce"
       },
-      "$description": "Secondary link color for lower contrast backgrounds"
+      "$description": "Secondary link color for lower contrast backgrounds",
+      "$themes": {
+        "White": "#0043ce",
+        "Gray 10": "#0043ce",
+        "Gray 90": "#a6c8ff",
+        "Gray 100": "#a6c8ff"
+      }
     },
     "link-inverse": {
       "$value": {
         "hex": "#78a9ff"
       },
-      "$description": "Links on $inverse-02 backgrounds"
+      "$description": "Links on $inverse-02 backgrounds",
+      "$themes": {
+        "White": "#78a9ff",
+        "Gray 10": "#78a9ff",
+        "Gray 90": "#0f62fe",
+        "Gray 100": "#0f62fe"
+      }
     },
     "link-inverse-hover": {
       "$value": {
         "hex": "#a6c8ff"
       },
-      "$description": "Hover color for links on $background-inverse backgrounds"
+      "$description": "Hover color for links on $background-inverse backgrounds",
+      "$themes": {
+        "White": "#a6c8ff",
+        "Gray 10": "#a6c8ff",
+        "Gray 90": "#0043ce",
+        "Gray 100": "#0043ce"
+      }
     },
     "link-inverse-active": {
       "$value": {
         "hex": "#f4f4f4"
       },
-      "$description": "Active color for links on $background-inverse backgrounds"
+      "$description": "Active color for links on $background-inverse backgrounds",
+      "$themes": {
+        "White": "#f4f4f4",
+        "Gray 10": "#f4f4f4",
+        "Gray 90": "#161616",
+        "Gray 100": "#161616"
+      }
     },
     "link-visited": {
       "$value": {
         "hex": "#8a3ffc"
       },
-      "$description": "Visited links"
+      "$description": "Visited links",
+      "$themes": {
+        "White": "#8a3ffc",
+        "Gray 10": "#8a3ffc",
+        "Gray 90": "#be95ff",
+        "Gray 100": "#be95ff"
+      }
     },
     "link-inverse-visited": {
       "$value": {
         "hex": "#be95ff"
       },
-      "$description": "Color for visited links on $background-inverse backgrounds"
+      "$description": "Color for visited links on $background-inverse backgrounds",
+      "$themes": {
+        "White": "#be95ff",
+        "Gray 10": "#be95ff",
+        "Gray 90": "#8a3ffc",
+        "Gray 100": "#8a3ffc"
+      }
     },
     "icon-primary": {
       "$value": {
         "hex": "#161616"
       },
-      "$description": "Primary icons"
+      "$description": "Primary icons",
+      "$themes": {
+        "White": "#161616",
+        "Gray 10": "#161616",
+        "Gray 90": "#f4f4f4",
+        "Gray 100": "#f4f4f4"
+      }
     },
     "icon-secondary": {
       "$value": {
         "hex": "#525252"
       },
-      "$description": "Secondary icons"
+      "$description": "Secondary icons",
+      "$themes": {
+        "White": "#525252",
+        "Gray 10": "#525252",
+        "Gray 90": "#c6c6c6",
+        "Gray 100": "#c6c6c6"
+      }
     },
     "icon-on-color": {
       "$value": {
         "hex": "#ffffff"
       },
-      "$description": "Icons on interactive colors;\nIcons on non-ui colors"
+      "$description": "Icons on interactive colors;\nIcons on non-ui colors",
+      "$themes": {
+        "White": "#ffffff",
+        "Gray 10": "#ffffff",
+        "Gray 90": "#ffffff",
+        "Gray 100": "#ffffff"
+      }
     },
     "icon-on-color-disabled": {
       "$value": {
         "hex": "#8d8d8d"
       },
-      "$description": "Disabled state color for $icon-on-color"
+      "$description": "Disabled state color for $icon-on-color",
+      "$themes": {
+        "White": "#8d8d8d",
+        "Gray 10": "#8d8d8d",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#6f6f6f"
+      }
     },
     "icon-interactive": {
       "$value": {
         "hex": "#0f62fe"
       },
-      "$description": "Icon color"
+      "$description": "Icon color",
+      "$themes": {
+        "White": "#0f62fe",
+        "Gray 10": "#0f62fe",
+        "Gray 90": "#ffffff",
+        "Gray 100": "#ffffff"
+      }
     },
     "icon-inverse": {
       "$value": {
         "hex": "#ffffff"
       },
-      "$description": "Inverse text color;\nInverse icon color"
+      "$description": "Inverse text color;\nInverse icon color",
+      "$themes": {
+        "White": "#ffffff",
+        "Gray 10": "#ffffff",
+        "Gray 90": "#161616",
+        "Gray 100": "#161616"
+      }
     },
     "icon-disabled": {
       "$value": {
         "hex": "#161616"
       },
-      "$description": "Disabled state for icons"
+      "$description": "Disabled state for icons",
+      "$themes": {
+        "White": "#161616",
+        "Gray 10": "#161616",
+        "Gray 90": "#f4f4f4",
+        "Gray 100": "#f4f4f4"
+      }
     },
     "support-error": {
       "$value": {
         "hex": "#da1e28"
       },
-      "$description": "Error"
+      "$description": "Error",
+      "$themes": {
+        "White": "#da1e28",
+        "Gray 10": "#da1e28",
+        "Gray 90": "#ff8389",
+        "Gray 100": "#fa4d56"
+      }
     },
     "support-success": {
       "$value": {
         "hex": "#24a148"
       },
-      "$description": "Success"
+      "$description": "Success",
+      "$themes": {
+        "White": "#24a148",
+        "Gray 10": "#24a148",
+        "Gray 90": "#42be65",
+        "Gray 100": "#42be65"
+      }
     },
     "support-warning": {
       "$value": {
         "hex": "#f1c21b"
       },
-      "$description": "Warning"
+      "$description": "Warning",
+      "$themes": {
+        "White": "#f1c21b",
+        "Gray 10": "#f1c21b",
+        "Gray 90": "#f1c21b",
+        "Gray 100": "#f1c21b"
+      }
     },
     "support-info": {
       "$value": {
         "hex": "#0043ce"
       },
-      "$description": "Information"
+      "$description": "Information",
+      "$themes": {
+        "White": "#0043ce",
+        "Gray 10": "#0043ce",
+        "Gray 90": "#4589ff",
+        "Gray 100": "#4589ff"
+      }
     },
     "support-error-inverse": {
       "$value": {
         "hex": "#fa4d56"
       },
-      "$description": "Danger in high contrast moments"
+      "$description": "Danger in high contrast moments",
+      "$themes": {
+        "White": "#fa4d56",
+        "Gray 10": "#fa4d56",
+        "Gray 90": "#da1e28",
+        "Gray 100": "#da1e28"
+      }
     },
     "support-success-inverse": {
       "$value": {
         "hex": "#42be65"
       },
-      "$description": "Success in high contrast moments"
+      "$description": "Success in high contrast moments",
+      "$themes": {
+        "White": "#42be65",
+        "Gray 10": "#42be65",
+        "Gray 90": "#24a148",
+        "Gray 100": "#24a148"
+      }
     },
     "support-warning-inverse": {
       "$value": {
         "hex": "#f1c21b"
       },
-      "$description": "Warning in high contrast moments"
+      "$description": "Warning in high contrast moments",
+      "$themes": {
+        "White": "#f1c21b",
+        "Gray 10": "#f1c21b",
+        "Gray 90": "#f1c21b",
+        "Gray 100": "#f1c21b"
+      }
     },
     "support-info-inverse": {
       "$value": {
         "hex": "#4589ff"
       },
-      "$description": "Information in high contrast moments"
+      "$description": "Information in high contrast moments",
+      "$themes": {
+        "White": "#4589ff",
+        "Gray 10": "#4589ff",
+        "Gray 100": "#0043ce"
+      }
     },
     "support-caution-major": {
       "$value": {
         "hex": "#ff832b"
       },
-      "$description": "Major caution"
+      "$description": "Major caution",
+      "$themes": {
+        "White": "#ff832b",
+        "Gray 10": "#ff832b",
+        "Gray 90": "#ff832b",
+        "Gray 100": "#ff832b"
+      }
     },
     "support-caution-minor": {
       "$value": {
         "hex": "#f1c21b"
       },
-      "$description": "Minor caution"
+      "$description": "Minor caution",
+      "$themes": {
+        "White": "#f1c21b",
+        "Gray 10": "#f1c21b",
+        "Gray 90": "#f1c21b",
+        "Gray 100": "#f1c21b"
+      }
     },
     "support-undefined": {
       "$value": {
         "hex": "#8a3ffc"
       },
-      "$description": "Undefined status"
+      "$description": "Undefined status",
+      "$themes": {
+        "White": "#8a3ffc",
+        "Gray 10": "#8a3ffc",
+        "Gray 90": "#a56eff",
+        "Gray 100": "#a56eff"
+      }
     },
     "focus": {
       "$value": {
         "hex": "#0f62fe"
       },
-      "$description": "Focus border;\nFocus underline"
+      "$description": "Focus border;\nFocus underline",
+      "$themes": {
+        "White": "#0f62fe",
+        "Gray 10": "#0f62fe",
+        "Gray 90": "#ffffff",
+        "Gray 100": "#ffffff"
+      }
     },
     "focus-inset": {
       "$value": {
         "hex": "#ffffff"
       },
-      "$description": "Inset border between focus element and the component"
+      "$description": "Inset border between focus element and the component",
+      "$themes": {
+        "White": "#ffffff",
+        "Gray 10": "#ffffff",
+        "Gray 90": "#161616",
+        "Gray 100": "#161616"
+      }
     },
     "focus-inverse": {
       "$value": {
         "hex": "#ffffff"
       },
-      "$description": "Focus on high contrast moments"
+      "$description": "Focus on high contrast moments",
+      "$themes": {
+        "White": "#ffffff",
+        "Gray 10": "#ffffff",
+        "Gray 90": "#0f62fe",
+        "Gray 100": "#0f62fe"
+      }
     },
     "interactive": {
       "$value": {
         "hex": "#0f62fe"
       },
-      "$description": "3:1 AA contrast for emphasized selected or active elements."
+      "$description": "3:1 AA contrast for emphasized selected or active elements.",
+      "$themes": {
+        "White": "#0f62fe",
+        "Gray 10": "#0f62fe",
+        "Gray 90": "#4589ff",
+        "Gray 100": "#4589ff"
+      }
     },
     "highlight": {
       "$value": {
         "hex": "#d0e2ff"
       },
-      "$description": "Highlight color"
+      "$description": "Highlight color",
+      "$themes": {
+        "White": "#d0e2ff",
+        "Gray 10": "#d0e2ff",
+        "Gray 90": "#002d9c",
+        "Gray 100": "#001d6c"
+      }
+    },
+    "overlay": {
+      "$value": {
+        "hex": "#00000099"
+      },
+      "$description": "Background overlay",
+      "$themes": {
+        "White": "#00000099",
+        "Gray 10": "#00000099",
+        "Gray 90": "#00000099",
+        "Gray 100": "#00000099"
+      }
     },
     "skeleton-background": {
       "$value": {
         "hex": "#e5e5e5"
       },
-      "$description": "Skeleton state of graphics"
+      "$description": "Skeleton state of graphics",
+      "$themes": {
+        "White": "#e5e5e5",
+        "Gray 10": "#e5e5e5",
+        "Gray 90": "#353535",
+        "Gray 100": "#353535"
+      }
     },
     "skeleton-element": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Skeleton state of texts"
+      "$description": "Skeleton state of texts",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#c6c6c6",
+        "Gray 90": "#525252",
+        "Gray 100": "#525252"
+      }
     },
     "toggle-off": {
       "$value": {
         "hex": "#8d8d8d"
       },
-      "$description": "Toggle background color in the off state"
+      "$description": "Toggle background color in the off state",
+      "$themes": {
+        "White": "#8d8d8d",
+        "Gray 10": "#8d8d8d",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#6f6f6f"
+      }
     },
     "button-primary": {
       "$value": {
         "hex": "#0f62fe"
       },
-      "$description": "Primary button background color"
+      "$description": "Primary button background color",
+      "$themes": {
+        "White": "#0f62fe",
+        "Gray 10": "#0f62fe",
+        "Gray 90": "#0f62fe",
+        "Gray 100": "#0f62fe"
+      }
     },
     "button-primary-hover": {
       "$value": {
         "hex": "#0353e9"
       },
-      "$description": "Hover color for $button-primary"
+      "$description": "Hover color for $button-primary",
+      "$themes": {
+        "White": "#0353e9",
+        "Gray 10": "#0353e9",
+        "Gray 90": "#0353e9",
+        "Gray 100": "#0353e9"
+      }
     },
     "button-primary-active": {
       "$value": {
         "hex": "#002d9c"
       },
-      "$description": "Active color for $button-primary"
+      "$description": "Active color for $button-primary",
+      "$themes": {
+        "White": "#002d9c",
+        "Gray 10": "#002d9c",
+        "Gray 90": "#002d9c",
+        "Gray 100": "#002d9c"
+      }
     },
     "button-secondary": {
       "$value": {
         "hex": "#393939"
       },
-      "$description": "Secondary button background color"
+      "$description": "Secondary button background color",
+      "$themes": {
+        "White": "#393939",
+        "Gray 10": "#393939",
+        "Gray 90": "#6f6f6f",
+        "Gray 100": "#6f6f6f"
+      }
     },
     "button-secondary-hover": {
       "$value": {
         "hex": "#4c4c4c"
       },
-      "$description": "Hover color for $button-secondary"
+      "$description": "Hover color for $button-secondary",
+      "$themes": {
+        "White": "#4c4c4c",
+        "Gray 10": "#4c4c4c",
+        "Gray 90": "#606060",
+        "Gray 100": "#606060"
+      }
     },
     "button-secondary-active": {
       "$value": {
         "hex": "#6f6f6f"
       },
-      "$description": "Active color for $button-secondary"
+      "$description": "Active color for $button-secondary",
+      "$themes": {
+        "White": "#6f6f6f",
+        "Gray 10": "#6f6f6f",
+        "Gray 90": "#393939",
+        "Gray 100": "#393939"
+      }
     },
     "button-tertiary": {
       "$value": {
         "hex": "#0f62fe"
       },
-      "$description": "Tertiary button border and text color"
+      "$description": "Tertiary button border and text color",
+      "$themes": {
+        "White": "#0f62fe",
+        "Gray 10": "#0f62fe",
+        "Gray 90": "#ffffff",
+        "Gray 100": "#ffffff"
+      }
     },
     "button-tertiary-hover": {
       "$value": {
         "hex": "#0353e9"
       },
-      "$description": "Hover color for $button-tertiary"
+      "$description": "Hover color for $button-tertiary",
+      "$themes": {
+        "White": "#0353e9",
+        "Gray 10": "#0353e9",
+        "Gray 90": "#f4f4f4",
+        "Gray 100": "#f4f4f4"
+      }
     },
     "button-tertiary-active": {
       "$value": {
         "hex": "#002d9c"
       },
-      "$description": "Active color for $button-tertiary"
+      "$description": "Active color for $button-tertiary",
+      "$themes": {
+        "White": "#002d9c",
+        "Gray 10": "#002d9c",
+        "Gray 90": "#c6c6c6",
+        "Gray 100": "#c6c6c6"
+      }
     },
     "button-danger-primary": {
       "$value": {
         "hex": "#da1e28"
       },
-      "$description": "Primary danger button background color;\n3:1 AA color contrast"
+      "$description": "Primary danger button background color;\n3:1 AA color contrast",
+      "$themes": {
+        "White": "#da1e28",
+        "Gray 10": "#da1e28",
+        "Gray 90": "#da1e28",
+        "Gray 100": "#da1e28"
+      }
     },
     "button-danger-secondary": {
       "$value": {
         "hex": "#da1e28"
       },
-      "$description": "Tertiary danger button border and text;\nGhost danger button text;\n4.5:1 AA color contrast"
+      "$description": "Tertiary danger button border and text;\nGhost danger button text;\n4.5:1 AA color contrast",
+      "$themes": {
+        "White": "#da1e28",
+        "Gray 10": "#da1e28",
+        "Gray 90": "#ff8389",
+        "Gray 100": "#fa4d56"
+      }
     },
     "button-danger-hover": {
       "$value": {
         "hex": "#ba1b23"
       },
-      "$description": "Hover state color for danger buttons"
+      "$description": "Hover state color for danger buttons",
+      "$themes": {
+        "White": "#ba1b23",
+        "Gray 10": "#ba1b23",
+        "Gray 90": "#ba1b23",
+        "Gray 100": "#ba1b23"
+      }
     },
     "button-danger-active": {
       "$value": {
         "hex": "#750e13"
       },
-      "$description": "Active state color for danger buttons"
+      "$description": "Active state color for danger buttons",
+      "$themes": {
+        "White": "#750e13",
+        "Gray 10": "#750e13",
+        "Gray 90": "#750e13",
+        "Gray 100": "#750e13"
+      }
     },
     "button-separator": {
       "$value": {
         "hex": "#e0e0e0"
       },
-      "$description": "3:1 AA element contrast;\nFluid button separator"
+      "$description": "3:1 AA element contrast;\nFluid button separator",
+      "$themes": {
+        "White": "#e0e0e0",
+        "Gray 10": "#e0e0e0",
+        "Gray 90": "#161616",
+        "Gray 100": "#161616"
+      }
     },
     "button-disabled": {
       "$value": {
         "hex": "#c6c6c6"
       },
-      "$description": "Disabled state color for all buttons"
+      "$description": "Disabled state color for all buttons",
+      "$themes": {
+        "White": "#c6c6c6",
+        "Gray 10": "#c6c6c6",
+        "Gray 90": "#6f6f6f",
+        "Gray 100": "#525252"
+      }
     },
     "tag-background-gray": {
       "$value": {
         "hex": "#e0e0e0"
       },
-      "$description": "Gray tag background"
+      "$description": "Gray tag background",
+      "$themes": {
+        "White": "#e0e0e0",
+        "Gray 10": "#e0e0e0",
+        "Gray 90": "#525252",
+        "Gray 100": "#525252"
+      }
     },
     "tag-color-gray": {
       "$value": {
         "hex": "#161616"
       },
-      "$description": "Gray tag text;\nGray tag icon"
+      "$description": "Gray tag text;\nGray tag icon",
+      "$themes": {
+        "White": "#161616",
+        "Gray 10": "#161616",
+        "Gray 90": "#e0e0e0",
+        "Gray 100": "#e0e0e0"
+      }
     },
     "tag-hover-gray": {
       "$value": {
         "hex": "#d1d1d1"
       },
-      "$description": "Gray tag hover for $tag-background-gray"
+      "$description": "Gray tag hover for $tag-background-gray",
+      "$themes": {
+        "White": "#d1d1d1",
+        "Gray 10": "#d1d1d1",
+        "Gray 90": "#636363",
+        "Gray 100": "#636363"
+      }
     },
     "tag-border-gray": {
       "$value": {
         "hex": "#a8a8a8"
       },
-      "$description": "Gray tag border for operational tag"
+      "$description": "Gray tag border for operational tag",
+      "$themes": {
+        "White": "#a8a8a8",
+        "Gray 10": "#a8a8a8",
+        "Gray 90": "#8d8d8d",
+        "Gray 100": "#8d8d8d"
+      }
     },
     "tag-background-cool-gray": {
       "$value": {
         "hex": "#dde1e6"
       },
-      "$description": "Cool gray tag background"
+      "$description": "Cool gray tag background",
+      "$themes": {
+        "White": "#dde1e6",
+        "Gray 10": "#cdd3da",
+        "Gray 90": "#4d5358",
+        "Gray 100": "#4d5358"
+      }
     },
     "tag-color-cool-gray": {
       "$value": {
         "hex": "#121619"
       },
-      "$description": "Cool gray tag text;\nCool gray tag icon"
+      "$description": "Cool gray tag text;\nCool gray tag icon",
+      "$themes": {
+        "White": "#121619",
+        "Gray 10": "#121619",
+        "Gray 90": "#dde1e6",
+        "Gray 100": "#dde1e6"
+      }
     },
     "tag-hover-cool-gray": {
       "$value": {
         "hex": "#cdd3da"
       },
-      "$description": "Cool gray tag hover for $tag-background-cool-gray"
+      "$description": "Cool gray tag hover for $tag-background-cool-gray",
+      "$themes": {
+        "White": "#cdd3da",
+        "Gray 10": "#c4c9d1",
+        "Gray 100": "#5d646a"
+      }
     },
     "tag-border-cool-gray": {
       "$value": {
         "hex": "#a2a9b0"
       },
-      "$description": "Cool gray tag border for operational tag"
+      "$description": "Cool gray tag border for operational tag",
+      "$themes": {
+        "White": "#a2a9b0",
+        "Gray 10": "#a2a9b0",
+        "Gray 90": "#878d96",
+        "Gray 100": "#878d96"
+      }
     },
     "tag-background-warm-gray": {
       "$value": {
         "hex": "#e5e0df"
       },
-      "$description": "Warm gray tag background"
+      "$description": "Warm gray tag background",
+      "$themes": {
+        "White": "#e5e0df",
+        "Gray 10": "#e5e0df",
+        "Gray 90": "#565151",
+        "Gray 100": "#565151"
+      }
     },
     "tag-color-warm-gray": {
       "$value": {
         "hex": "#171414"
       },
-      "$description": "Warm gray tag text;\nWarm gray tag icon"
+      "$description": "Warm gray tag text;\nWarm gray tag icon",
+      "$themes": {
+        "White": "#171414",
+        "Gray 10": "#171414",
+        "Gray 90": "#e5e0df",
+        "Gray 100": "#e5e0df"
+      }
     },
     "tag-hover-warm-gray": {
       "$value": {
         "hex": "#d8d0cf"
       },
-      "$description": "Warm gray tag hover for  $tag-background-warm-gray"
+      "$description": "Warm gray tag hover for  $tag-background-warm-gray",
+      "$themes": {
+        "White": "#d8d0cf",
+        "Gray 10": "#d8d0cf",
+        "Gray 90": "#696363",
+        "Gray 100": "#696363"
+      }
     },
     "tag-border-warm-gray": {
       "$value": {
         "hex": "#ada8a8"
       },
-      "$description": "Warm gray tag border for operational tag"
+      "$description": "Warm gray tag border for operational tag",
+      "$themes": {
+        "White": "#ada8a8",
+        "Gray 10": "#ada8a8",
+        "Gray 90": "#8f8b8b",
+        "Gray 100": "#8f8b8b"
+      }
     },
     "tag-background-red": {
       "$value": {
         "hex": "#ffd7d9"
       },
-      "$description": "Red tag background"
+      "$description": "Red tag background",
+      "$themes": {
+        "White": "#ffd7d9",
+        "Gray 10": "#ffd7d9",
+        "Gray 90": "#a2191f",
+        "Gray 100": "#a2191f"
+      }
     },
     "tag-color-red": {
       "$value": {
         "hex": "#a2191f"
       },
-      "$description": "Red tag text;\nRed tag icon"
+      "$description": "Red tag text;\nRed tag icon",
+      "$themes": {
+        "White": "#a2191f",
+        "Gray 10": "#a2191f",
+        "Gray 90": "#ffd7d9",
+        "Gray 100": "#ffd7d9"
+      }
     },
     "tag-hover-red": {
       "$value": {
         "hex": "#ffc2c5"
       },
-      "$description": "Red tag hover for $tag-background-red"
+      "$description": "Red tag hover for $tag-background-red",
+      "$themes": {
+        "White": "#ffc2c5",
+        "Gray 10": "#ffc2c5",
+        "Gray 90": "#c21e25",
+        "Gray 100": "#c21e25"
+      }
     },
     "tag-border-red": {
       "$value": {
         "hex": "#ff8389"
       },
-      "$description": "Red tag border for operational tag"
+      "$description": "Red tag border for operational tag",
+      "$themes": {
+        "White": "#ff8389",
+        "Gray 10": "#ff8389",
+        "Gray 90": "#fa4d56",
+        "Gray 100": "#fa4d56"
+      }
     },
     "tag-background-magenta": {
       "$value": {
         "hex": "#ffd6e8"
       },
-      "$description": "Magenta tag background"
+      "$description": "Magenta tag background",
+      "$themes": {
+        "White": "#ffd6e8",
+        "Gray 10": "#ffd6e8",
+        "Gray 90": "#9f1853",
+        "Gray 100": "#9f1853"
+      }
     },
     "tag-color-magenta": {
       "$value": {
         "hex": "#9f1853"
       },
-      "$description": "Magenta tag text;\nMagenta tag icon"
+      "$description": "Magenta tag text;\nMagenta tag icon",
+      "$themes": {
+        "White": "#9f1853",
+        "Gray 10": "#9f1853",
+        "Gray 90": "#ffd6e8",
+        "Gray 100": "#ffd6e8"
+      }
     },
     "tag-hover-magenta": {
       "$value": {
         "hex": "#ffbdda"
       },
-      "$description": "Magenta tag hover for $tag-background-magenta"
+      "$description": "Magenta tag hover for $tag-background-magenta",
+      "$themes": {
+        "White": "#ffbdda",
+        "Gray 10": "#ffbdda",
+        "Gray 90": "#bf1d63",
+        "Gray 100": "#bf1d63"
+      }
     },
     "tag-border-magenta": {
       "$value": {
         "hex": "#ff7eb6"
       },
-      "$description": "Magenta tag border for operational tag"
+      "$description": "Magenta tag border for operational tag",
+      "$themes": {
+        "White": "#ff7eb6",
+        "Gray 10": "#ff7eb6",
+        "Gray 90": "#ee5396",
+        "Gray 100": "#ee5396"
+      }
     },
     "tag-background-purple": {
       "$value": {
         "hex": "#e8daff"
       },
-      "$description": "Purple tag background"
+      "$description": "Purple tag background",
+      "$themes": {
+        "White": "#e8daff",
+        "Gray 10": "#e8daff",
+        "Gray 90": "#6929c4",
+        "Gray 100": "#6929c4"
+      }
     },
     "tag-color-purple": {
       "$value": {
         "hex": "#6929c4"
       },
-      "$description": "Purple tag text;\nPurple tag icon"
+      "$description": "Purple tag text;\nPurple tag icon",
+      "$themes": {
+        "White": "#6929c4",
+        "Gray 10": "#6929c4",
+        "Gray 90": "#e8daff",
+        "Gray 100": "#e8daff"
+      }
     },
     "tag-hover-purple": {
       "$value": {
         "hex": "#dcc7ff"
       },
-      "$description": "Purple tag hover for $tag-background-purple"
+      "$description": "Purple tag hover for $tag-background-purple",
+      "$themes": {
+        "White": "#dcc7ff",
+        "Gray 10": "#dcc7ff",
+        "Gray 90": "#7c3dd6",
+        "Gray 100": "#7c3dd6"
+      }
     },
     "tag-border-purple": {
       "$value": {
         "hex": "#be95ff"
       },
-      "$description": "Purple tag border for operational tag"
+      "$description": "Purple tag border for operational tag",
+      "$themes": {
+        "White": "#be95ff",
+        "Gray 10": "#be95ff",
+        "Gray 90": "#a56eff",
+        "Gray 100": "#a56eff"
+      }
     },
     "tag-background-blue": {
       "$value": {
         "hex": "#d0e2ff"
       },
-      "$description": "Blue tag background"
+      "$description": "Blue tag background",
+      "$themes": {
+        "White": "#d0e2ff",
+        "Gray 10": "#d0e2ff",
+        "Gray 90": "#0043ce",
+        "Gray 100": "#0043cd"
+      }
     },
     "tag-color-blue": {
       "$value": {
         "hex": "#0043ce"
       },
-      "$description": "Blue tag text;\nBlue tag icon"
+      "$description": "Blue tag text;\nBlue tag icon",
+      "$themes": {
+        "White": "#0043ce",
+        "Gray 10": "#0043ce",
+        "Gray 90": "#d0e2ff",
+        "Gray 100": "#d0e2ff"
+      }
     },
     "tag-hover-blue": {
       "$value": {
         "hex": "#b8d3ff"
       },
-      "$description": "Blue tag hover for $tag-background-blue"
+      "$description": "Blue tag hover for $tag-background-blue",
+      "$themes": {
+        "White": "#b8d3ff",
+        "Gray 10": "#b8d3ff",
+        "Gray 90": "#0053ff",
+        "Gray 100": "#0053ff"
+      }
     },
     "tag-border-blue": {
       "$value": {
         "hex": "#78a9ff"
       },
-      "$description": "Blue tag border for operational tag"
+      "$description": "Blue tag border for operational tag",
+      "$themes": {
+        "White": "#78a9ff",
+        "Gray 10": "#78a9ff",
+        "Gray 90": "#4589ff",
+        "Gray 100": "#4589ff"
+      }
     },
     "tag-background-cyan": {
       "$value": {
         "hex": "#bae6ff"
       },
-      "$description": "Cyan tag background"
+      "$description": "Cyan tag background",
+      "$themes": {
+        "White": "#bae6ff",
+        "Gray 10": "#bae6ff",
+        "Gray 90": "#005d5d",
+        "Gray 100": "#00539a"
+      }
     },
     "tag-color-cyan": {
       "$value": {
         "hex": "#00539a"
       },
-      "$description": "Cyan tag text;\nCyan tag icon"
+      "$description": "Cyan tag text;\nCyan tag icon",
+      "$themes": {
+        "White": "#00539a",
+        "Gray 10": "#00539a",
+        "Gray 90": "#9ef0f0",
+        "Gray 100": "#bae6ff"
+      }
     },
     "tag-hover-cyan": {
       "$value": {
         "hex": "#99daff"
       },
-      "$description": "Cyan tag hover for $tag-background-cyan"
+      "$description": "Cyan tag hover for $tag-background-cyan",
+      "$themes": {
+        "White": "#99daff",
+        "Gray 10": "#99daff",
+        "Gray 90": "#007070",
+        "Gray 100": "#0066bd"
+      }
     },
     "tag-border-cyan": {
       "$value": {
         "hex": "#33b1ff"
       },
-      "$description": "Cyan tag border for operational tag"
+      "$description": "Cyan tag border for operational tag",
+      "$themes": {
+        "White": "#33b1ff",
+        "Gray 10": "#33b1ff",
+        "Gray 90": "#009d9a",
+        "Gray 100": "#1192e8"
+      }
     },
     "tag-background-teal": {
       "$value": {
         "hex": "#9ef0f0"
       },
-      "$description": "Teal tag background"
+      "$description": "Teal tag background",
+      "$themes": {
+        "White": "#9ef0f0",
+        "Gray 10": "#9ef0f0",
+        "Gray 100": "#005d5d"
+      }
     },
     "tag-color-teal": {
       "$value": {
         "hex": "#005d5d"
       },
-      "$description": "Teal tag text;\nTeal tag icon"
+      "$description": "Teal tag text;\nTeal tag icon",
+      "$themes": {
+        "White": "#005d5d",
+        "Gray 100": "#9ef0f0"
+      }
     },
     "tag-hover-teal": {
       "$value": {
         "hex": "#57e5e5"
       },
-      "$description": "Teal tag hover for $tag-background-teal"
+      "$description": "Teal tag hover for $tag-background-teal",
+      "$themes": {
+        "White": "#57e5e5",
+        "Gray 10": "#57e5e5",
+        "Gray 100": "#007070"
+      }
     },
     "tag-border-teal": {
       "$value": {
         "hex": "#08bdba"
       },
-      "$description": "Teal tag border for operational tag"
+      "$description": "Teal tag border for operational tag",
+      "$themes": {
+        "White": "#08bdba",
+        "Gray 10": "#08bdba",
+        "Gray 100": "#009d9a"
+      }
     },
     "tag-background-green": {
       "$value": {
         "hex": "#a7f0ba"
       },
-      "$description": "Green tag background"
+      "$description": "Green tag background",
+      "$themes": {
+        "White": "#a7f0ba",
+        "Gray 10": "#a7f0ba",
+        "Gray 90": "#0e6027",
+        "Gray 100": "#0e6027"
+      }
     },
     "tag-color-green": {
       "$value": {
         "hex": "#0e6027"
       },
-      "$description": "Green tag text;\nGreen tag icon"
+      "$description": "Green tag text;\nGreen tag icon",
+      "$themes": {
+        "White": "#0e6027",
+        "Gray 10": "#0e6027",
+        "Gray 90": "#a7f0ba",
+        "Gray 100": "#a7f0ba"
+      }
     },
     "tag-hover-green": {
       "$value": {
         "hex": "#74e792"
       },
-      "$description": "Green tag hover for $tag-background-green"
+      "$description": "Green tag hover for $tag-background-green",
+      "$themes": {
+        "White": "#74e792",
+        "Gray 10": "#74e792",
+        "Gray 90": "#11742f",
+        "Gray 100": "#11742f"
+      }
     },
     "tag-border-green": {
       "$value": {
         "hex": "#42be65"
       },
-      "$description": "Green tag border for operational tag"
+      "$description": "Green tag border for operational tag",
+      "$themes": {
+        "White": "#42be65",
+        "Gray 10": "#42be65",
+        "Gray 90": "#24a148",
+        "Gray 100": "#24a148"
+      }
+    },
+    "$tag-color-teal": {
+      "$value": {
+        "hex": "#005d5d"
+      },
+      "$description": "Teal tag text;\nTeal tag icon",
+      "$themes": {
+        "Gray 10": "#005d5d"
+      }
     },
     "content-switcher-background": {
       "$value": {
         "hex": "#e0e0e0"
       },
-      "$description": "Low contrast background color"
+      "$description": "Low contrast background color",
+      "$themes": {
+        "White": "#e0e0e0",
+        "Gray 10": "#e0e0e0"
+      }
     },
     "content-switcher-background-hover": {
       "$value": {
         "hex": "#d1d1d1"
       },
-      "$description": "Low contrast hover color for $content-switcher-background"
+      "$description": "Low contrast hover color for $content-switcher-background",
+      "$themes": {
+        "White": "#d1d1d1",
+        "Gray 10": "#d1d1d1",
+        "Gray 90": "#8d8d8d1f",
+        "Gray 100": "#8d8d8d1f"
+      }
     },
     "content-switcher-selected": {
       "$value": {
         "hex": "#ffffff"
       },
-      "$description": "Low contrast selected color"
+      "$description": "Low contrast selected color",
+      "$themes": {
+        "White": "#ffffff",
+        "Gray 10": "#ffffff",
+        "Gray 90": "#8d8d8d3d",
+        "Gray 100": "#8d8d8d3d"
+      }
+    }
+  },
+  "space": {
+    "sm": {
+      "$type": "dimension",
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    }
+  },
+  "radius": {
+    "md": {
+      "$type": "dimension",
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    }
+  },
+  "size": {
+    "touch-target": {
+      "$type": "dimension",
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      }
     }
   }
 }

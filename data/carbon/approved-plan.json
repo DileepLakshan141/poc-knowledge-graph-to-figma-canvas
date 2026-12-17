@@ -1,0 +1,54 @@
+{
+  "theme": "White",
+  "background": "#ffffff",
+  "textColor": "#161616",
+  "screens": [
+    {
+      "id": "SavedAddresses",
+      "elements": [
+        {
+          "component": "ScreenTitle",
+          "label": "Saved Addresses"
+        },
+        {
+          "component": "ListItem",
+          "label": "Home"
+        },
+        {
+          "component": "ListItem",
+          "label": "Work"
+        },
+        {
+          "component": "Button",
+          "label": "Delete",
+          "background": "#da1e28",
+          "textColor": "#ffffff",
+          "height": 48
+        }
+      ]
+    },
+    {
+      "id": "ConfirmDelete",
+      "elements": [
+        {
+          "component": "ScreenTitle",
+          "label": "Confirm Delete"
+        },
+        {
+          "component": "Button",
+          "label": "Cancel",
+          "background": "#393939",
+          "textColor": "#ffffff",
+          "height": 48
+        },
+        {
+          "component": "Button",
+          "label": "Delete",
+          "background": "#da1e28",
+          "textColor": "#ffffff",
+          "height": 48
+        }
+      ]
+    }
+  ]
+}
