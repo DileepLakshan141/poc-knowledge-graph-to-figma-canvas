@@ -1,0 +1,9 @@
+<textarea id="plan" rows="14" style="width: 100%"></textarea>
+<button id="draw">Draw</button>
+
+<script>
+  document.getElementById("draw").onclick = () => {
+    const text = document.getElementById("plan").value;
+    parent.postMessage({ pluginMessage: text }, "*");
+  };
+</script>

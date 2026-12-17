@@ -19,6 +19,7 @@ const tokens = [
   token("color.text-primary", "#161616", "#f4f4f4"),
   token("color.button-primary", "#0f62fe", "#0f62fe"),
   token("color.text-on-color", "#ffffff", "#ffffff"),
+  token("color.layer-01", "#f4f4f4", "#262626"),
   { name: "size.touch-target", value: 48 },
 ];
 

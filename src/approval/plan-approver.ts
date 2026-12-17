@@ -31,6 +31,7 @@ export class PlanApprover {
       theme,
       background: await this.colour("color.background", theme),
       textColor: await this.colour("color.text-primary", theme),
+      layer: await this.colour("color.layer-01", theme),
       screens,
     };
     writeFileSync(this.outputPath, JSON.stringify(approved, null, 2));
